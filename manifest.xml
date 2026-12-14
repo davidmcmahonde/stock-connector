@@ -15,9 +15,9 @@
   <DefaultLocale>en-US</DefaultLocale>
   <DisplayName DefaultValue="Stock Connector"/>
   <Description DefaultValue="Link live stock, ETF, currency, crypto and metal prices to cells and keep them updated automatically."/>
-  <IconUrl DefaultValue="https://localhost:3000/assets/icon-32.png"/>
-  <HighResolutionIconUrl DefaultValue="https://localhost:3000/assets/icon-64.png"/>
-  <SupportUrl DefaultValue="https://localhost:3000/src/help.html"/>
+  <IconUrl DefaultValue="https://davidmcmahonde.github.io/stock-connector/assets/icon-32.png"/>
+  <HighResolutionIconUrl DefaultValue="https://davidmcmahonde.github.io/stock-connector/assets/icon-64.png"/>
+  <SupportUrl DefaultValue="https://davidmcmahonde.github.io/stock-connector/src/help.html"/>
   <Hosts>
     <Host Name="Workbook"/>
   </Hosts>
@@ -27,7 +27,7 @@
     </Sets>
   </Requirements>
   <DefaultSettings>
-    <SourceLocation DefaultValue="https://localhost:3000/src/taskpane.html"/>
+    <SourceLocation DefaultValue="https://davidmcmahonde.github.io/stock-connector/src/taskpane.html"/>
   </DefaultSettings>
   <Permissions>ReadWriteDocument</Permissions>
 
@@ -74,14 +74,14 @@
     </Hosts>
     <Resources>
       <bt:Images>
-        <bt:Image id="Icon.16" DefaultValue="https://localhost:3000/assets/icon-16.png"/>
-        <bt:Image id="Icon.32" DefaultValue="https://localhost:3000/assets/icon-32.png"/>
-        <bt:Image id="Icon.80" DefaultValue="https://localhost:3000/assets/icon-80.png"/>
+        <bt:Image id="Icon.16" DefaultValue="https://davidmcmahonde.github.io/stock-connector/assets/icon-16.png"/>
+        <bt:Image id="Icon.32" DefaultValue="https://davidmcmahonde.github.io/stock-connector/assets/icon-32.png"/>
+        <bt:Image id="Icon.80" DefaultValue="https://davidmcmahonde.github.io/stock-connector/assets/icon-80.png"/>
       </bt:Images>
       <bt:Urls>
-        <bt:Url id="Commands.Url" DefaultValue="https://localhost:3000/src/commands.html"/>
-        <bt:Url id="Taskpane.Url" DefaultValue="https://localhost:3000/src/taskpane.html"/>
-        <bt:Url id="Help.Url" DefaultValue="https://localhost:3000/src/help.html"/>
+        <bt:Url id="Commands.Url" DefaultValue="https://davidmcmahonde.github.io/stock-connector/src/commands.html"/>
+        <bt:Url id="Taskpane.Url" DefaultValue="https://davidmcmahonde.github.io/stock-connector/src/taskpane.html"/>
+        <bt:Url id="Help.Url" DefaultValue="https://davidmcmahonde.github.io/stock-connector/src/help.html"/>
       </bt:Urls>
       <bt:ShortStrings>
         <bt:String id="GetStarted.Title" DefaultValue="Stock Connector is ready"/>
