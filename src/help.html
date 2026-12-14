@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Stock Connector – Help</title>
+  <style>
+    body { font: 15px/1.55 "Segoe UI", -apple-system, sans-serif; max-width: 720px; margin: 32px auto; padding: 0 20px; color: #1f2328; }
+    code { background: #f1f3f5; padding: 1px 5px; border-radius: 4px; }
+    h1 { font-size: 24px; } h2 { font-size: 17px; margin-top: 28px; }
+  </style>
+</head>
+<body>
+  <h1>Stock Connector</h1>
+  <p>Links live prices to cells in Excel and refreshes them automatically.</p>
+
+  <h2>Getting started</h2>
+  <ol>
+    <li>Click <b>Stock Connector</b> on the Home tab.</li>
+    <li>Open Settings (⚙) and paste a free API key from <a href="https://finnhub.io/register">Finnhub</a> and/or <a href="https://twelvedata.com/register">Twelve Data</a>.</li>
+    <li>Select the cell where the price should go, type a ticker or company name, pick a result and press <b>Link</b>. The % change goes in the next cell to the right unless you change it.</li>
+  </ol>
+
+  <h2>Which provider?</h2>
+  <p><b>Finnhub</b> – US stocks and ETFs, real-time, 60 calls a minute free. Crypto with exchange symbols such as <code>BINANCE:BTCUSDT</code>.</p>
+  <p><b>Twelve Data</b> – international stocks (e.g. SAP on XETRA), currency pairs (<code>EUR/USD</code>), crypto (<code>BTC/USD</code>) and metals (<code>XAU/USD</code>, <code>XAG/USD</code>). The free plan allows 8 credits a minute and 800 a day, so refresh every 15 minutes or so.</p>
+
+  <h2>Using prices elsewhere</h2>
+  <p>Every linked symbol is listed on the <b>StockConnector</b> sheet (Symbol, Price, Change %, Change, Name, Currency, Updated, Source). Look prices up from anywhere:</p>
+  <p><code>=VLOOKUP("AAPL",StockConnector!A:C,2,FALSE)</code> – price<br>
+     <code>=VLOOKUP("AAPL",StockConnector!A:C,3,FALSE)</code> – % change</p>
+  <p>Linked cells are tracked with named ranges (<code>SC_…</code>), so they follow the cell if you insert rows or columns.</p>
+
+  <h2>Good to know</h2>
+  <ul>
+    <li>Prices refresh while the Stock Connector pane is open. The pane opens automatically with workbooks that use it (can be turned off in Settings).</li>
+    <li>“Only refresh while markets are open” uses the regular US session for Finnhub and the exchange's own open/closed flag for Twelve Data.</li>
+    <li>API keys are stored on your computer, not in the workbook, so sharing a workbook doesn't share your keys.</li>
+  </ul>
+</body>
+</html>

@@ -1,0 +1,21 @@
+{
+  "name": "stock-connector",
+  "version": "1.0.0",
+  "description": "Excel add-in that links live stock, currency and crypto prices to cells.",
+  "private": true,
+  "scripts": {
+    "certs": "office-addin-dev-certs install",
+    "start": "http-server . -p 3000 -S -C \"$HOME/.office-addin-dev-certs/localhost.crt\" -K \"$HOME/.office-addin-dev-certs/localhost.key\" -c-1 --cors",
+    "start:win": "http-server . -p 3000 -S -C \"%USERPROFILE%\\.office-addin-dev-certs\\localhost.crt\" -K \"%USERPROFILE%\\.office-addin-dev-certs\\localhost.key\" -c-1 --cors",
+    "sideload": "office-addin-dev-settings sideload manifest.xml",
+    "validate": "office-addin-manifest validate manifest.xml",
+    "set-url": "node scripts/set-url.js",
+    "test": "node --test test/*.test.js"
+  },
+  "devDependencies": {
+    "http-server": "^14.1.1",
+    "office-addin-dev-certs": "^1.13.0",
+    "office-addin-dev-settings": "^2.3.0",
+    "office-addin-manifest": "^1.13.0"
+  }
+}
